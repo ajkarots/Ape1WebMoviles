@@ -1,0 +1,70 @@
+{
+  "hash": "944e4576",
+  "configHash": "46f62d93",
+  "lockfileHash": "db1fe733",
+  "browserHash": "4a32dd6f",
+  "optimized": {
+    "@angular/common/http": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "976ed613",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "8e064073",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "b60899ea",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "24a62a5d",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "28858c2c",
+      "needsInterop": false
+    },
+    "rxjs": {
+      "src": "../../../../../../node_modules/rxjs/dist/esm5/index.js",
+      "file": "rxjs.js",
+      "fileHash": "2368fed6",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "_platform_location-chunk-BDqCnP2c": {
+      "file": "_platform_location-chunk-BDqCnP2c.js",
+      "isDynamicEntry": false
+    },
+    "common-ChVx-jTY": {
+      "file": "common-ChVx-jTY.js",
+      "isDynamicEntry": false
+    },
+    "core-DnJhzkQh": {
+      "file": "core-DnJhzkQh.js",
+      "isDynamicEntry": false
+    },
+    "esm5-ChK3bs0s": {
+      "file": "esm5-ChK3bs0s.js",
+      "isDynamicEntry": false
+    },
+    "http-DIrQlUjQ": {
+      "file": "http-DIrQlUjQ.js",
+      "isDynamicEntry": false
+    },
+    "platform-browser-Bhn9aKie": {
+      "file": "platform-browser-Bhn9aKie.js",
+      "isDynamicEntry": false
+    }
+  }
+}

@@ -1,0 +1,38 @@
+.home-container {
+  text-align: center;
+  padding: 2rem;
+}
+
+.tarjetas {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.tarjeta {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  width: 250px;
+  text-decoration: none;
+  color: var(--color-text);
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-primary);
+}
+
+.tarjeta h2 {
+  margin-top: 0;
+  color: var(--color-primary);
+}
+
+.tarjeta p {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}

@@ -1,0 +1,18 @@
+<h2>{{ idCurso ? "Editar curso" : "Nuevo curso" }}</h2>
+
+<form [formGroup]="form" (ngSubmit)="guardar()">
+  <label>
+    Nombre del curso
+    <input type="text" formControlName="nombre" placeholder="Ej. Matemáticas Discretas" />
+  </label>
+
+  <label>
+    Descripción
+    <textarea formControlName="descripcion" rows="3" placeholder="Descripción opcional"></textarea>
+  </label>
+
+  <div class="acciones-form">
+    <button type="submit" [disabled]="form.invalid">Guardar</button>
+    <a routerLink="/cursos">Cancelar</a>
+  </div>
+</form>
